@@ -1,0 +1,22 @@
+{
+
+
+    "Tags":["starter","mega","gmax","regional","legendary","mythical"],
+    "PlayerTags":["Premium","Want","other"],
+    "default-search-string":"0*,1*,2*,3* & !legendary & !mythical & !shiny & !gigantamax & !dynamax & !favorite & !ultrabeast & !traded",
+
+
+    "Mons": {
+            "Bulbasaur": {
+            "keys":["starter","mega","gmax"],
+            "region":1,
+            "types":["grass","poison"]
+        }
+    }
+
+
+
+
+
+
+}
